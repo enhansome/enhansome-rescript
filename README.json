@@ -204,7 +204,7 @@
                     "open_issues": 12,
                     "owner": "rescript-lang",
                     "repo": "vim-rescript",
-                    "stars": 164,
+                    "stars": 160,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:39:18.502Z"
@@ -599,7 +599,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:26:21.879Z",
+    "last_updated": "2026-11-29T16:33:24.753Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of materials about the ReScript programming language and toolchain.",

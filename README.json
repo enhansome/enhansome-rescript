@@ -358,7 +358,7 @@
                 "language": "ReScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-18T17:28:58Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "darklang",
                 "repo": "classic-dark",
                 "stars": 70,
@@ -599,7 +599,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:04:35.207Z",
+    "last_updated": "2026-12-03T09:30:48.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of materials about the ReScript programming language and toolchain.",
